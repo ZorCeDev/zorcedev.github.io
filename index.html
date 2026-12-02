@@ -42,59 +42,120 @@
   <div class="hero-inner">
     <div class="hero-intro">
       <div class="dot-live"></div>
-      Game Developer · Just getting started
+      <span data-i18n="home.hero.tag">Desarrollador junior · Automatización, IA y full stack</span>
     </div>
-    <h1 class="hero-title">
-      Making games<br>
-      <span class="dim">and the tools</span><br>
-      <span class="hi">to build them right.</span>
+    <h1 class="hero-title" data-i18n-html="home.hero.title">
+      Construyo herramientas<br>
+      <span class="dim">que resuelven problemas</span><br>
+      <span class="hi">y hacen el trabajo solas.</span>
     </h1>
-    <p class="hero-sub">
-      Hi, I'm ZorCeDev. I'm a <strong>software engineer and a game developer</strong>. I love building games — and when I can't find the tools I need, <em>I build those too.</em>
+    <p class="hero-sub" data-i18n-html="home.hero.sub">
+      Soy César Traver (ZorCeDev), desarrollador junior en Castellón. Trabajo en <strong>automatización con n8n e IA, desarrollo full stack y apps</strong>, y vengo de <em>los videojuegos y la realidad virtual</em>.
     </p>
     <div class="hero-actions">
-      <a href="products.html" class="btn btn-fill">See My Work →</a>
-      <a href="links.html" class="btn btn-outline">Get in Touch</a>
+      <a href="products.html" class="btn btn-fill" data-i18n="home.hero.cta.work">Ver proyectos →</a>
+      <a href="docs/CV_Cesar_Traver.pdf" class="btn btn-outline" download data-i18n="cv.download">Descargar CV</a>
+      <a href="links.html" class="btn btn-outline" data-i18n="home.hero.cta.contact">Contacto</a>
     </div>
   </div>
 </section>
 
-<div class="divider"><div class="divider-line"></div><div class="divider-label">About me</div><div class="divider-line"></div></div>
+<div class="divider"><div class="divider-line"></div><div class="divider-label" data-i18n="home.divider.about">Sobre mí</div><div class="divider-line"></div></div>
 
 <!-- ABOUT -->
 <section id="about">
   <div class="about-grid">
     <div class="reveal">
-      <div class="section-tag">Who I am</div>
-      <h2 class="section-title">A developer learning by doing.</h2>
-      <p class="about-text">
-        I'm <strong>César</strong>, known online as ZorCeDev. I studied cross-platform application development (DAM) for two years, which gave me a solid foundation in <em>software architecture</em>. Now I'm one year deep into Unity, and I'm fully hooked.
+      <div class="section-tag" data-i18n="home.about.tag">Quién soy</div>
+      <h2 class="section-title" data-i18n="home.about.title">Si una tarea se repite, la automatizo.</h2>
+      <p class="about-text" data-i18n-html="home.about.p1">
+        Soy <strong>César Traver</strong>, ZorCeDev en internet, de Castellón de la Plana. Me formé en <strong>Desarrollo de Aplicaciones Multiplataforma (DAM)</strong> y en Sistemas Microinformáticos y Redes, y después me especialicé en videojuegos y realidad virtual.
       </p>
-      <p class="about-text">
-        I'm <strong>just starting out</strong> — my first game is a school project, my first asset just hit the Unity Asset Store. But everything I ship is something I've thought hard about, built carefully, and tested myself. I care about doing things properly from day one.
+      <p class="about-text" data-i18n-html="home.about.p2">
+        Lo que más me gusta es construir <em>herramientas que resuelven un problema concreto y después funcionan solas</em>: flujos de n8n que actualizan datos y envían informes cada mañana, agentes de IA que leen facturas o una web full stack que mantengo en mi propio servidor.
       </p>
-      <p class="about-text">
-        My goal is to <em>keep making games and apps</em>, keep learning, and share useful tools with developers along the way.
+      <p class="about-text" data-i18n-html="home.about.p3">
+        Los videojuegos y la VR son mi diferenciador: me dieron una base de arquitectura (SOLID, inyección de dependencias, ScriptableObjects) que ahora aplico en todo lo que hago.
       </p>
       <div class="stack">
-        <div class="stack-item"><span class="stack-icon">▸</span> Unity · C# · 2D and 3D game development</div>
-        <div class="stack-item"><span class="stack-icon">▸</span> SOLID · Design Patterns</div>
-        <div class="stack-item"><span class="stack-icon">▸</span> Android Studio</div>
-        <div class="stack-item"><span class="stack-icon">▸</span> ScriptableObject-driven architecture</div>
-        <div class="stack-item"><span class="stack-icon">▸</span> Next.js · TypeScript · ASP.NET Core</div>
+        <div class="stack-item"><span class="stack-icon">▸</span><span data-i18n-html="home.stack.automation"><strong>Automatización e IA</strong> n8n · agentes de IA · API de Gemini · bots de Telegram · webhooks · APIs REST</span></div>
+        <div class="stack-item"><span class="stack-icon">▸</span><span data-i18n-html="home.stack.web"><strong>Web y backend</strong> Next.js · TypeScript · ASP.NET Core · PostgreSQL · TailwindCSS</span></div>
+        <div class="stack-item"><span class="stack-icon">▸</span><span data-i18n-html="home.stack.devops"><strong>Servidores y DevOps</strong> VPS (OVH) · Debian · Docker · Caddy · GitHub Actions · Git</span></div>
+        <div class="stack-item"><span class="stack-icon">▸</span><span data-i18n-html="home.stack.apps"><strong>Apps y ERP</strong> Kotlin · Jetpack Compose · Android · Python · Odoo (básico)</span></div>
+        <div class="stack-item"><span class="stack-icon">▸</span><span data-i18n-html="home.stack.games"><strong>Videojuegos y XR</strong> Unity · C# · Godot · XR Interaction Toolkit · Netcode for GameObjects · ScriptableObjects · SOLID · inyección de dependencias</span></div>
       </div>
     </div>
     <div class="reveal">
       <div class="about-card">
-        <p class="card-quote">"I started making tools because I wanted to build better games. Turns out both things teach you the same lessons."</p>
-        <div class="card-meta">— ZorCeDev, 2026</div>
+        <p class="card-quote" data-i18n="home.card.quote">Construyo herramientas que resuelven problemas reales y hacen el trabajo solas.</p>
+        <div class="card-meta">— César Traver · ZorCeDev</div>
         <div class="card-stats">
-          <div class="cstat"><div class="cstat-n">3yr</div><div class="cstat-l">Studied Software Development</div></div>
-          <div class="cstat"><div class="cstat-n">1</div><div class="cstat-l">App</div></div>
-          <div class="cstat"><div class="cstat-n">2</div><div class="cstat-l">Game shipped</div></div>
-          <div class="cstat"><div class="cstat-n">1</div><div class="cstat-l">Asset published</div></div>
-          <div class="cstat"><div class="cstat-n">1</div><div class="cstat-l">Web app shipped</div></div>
+          <div class="cstat"><div class="cstat-n" data-i18n="home.stat.cards.n">+23.000</div><div class="cstat-l" data-i18n="home.stat.cards.l">cartas en ColorlessBox</div></div>
+          <div class="cstat"><div class="cstat-n">13</div><div class="cstat-l" data-i18n="home.stat.langs.l">idiomas en ColorlessBox</div></div>
+          <div class="cstat"><div class="cstat-n">2</div><div class="cstat-l" data-i18n="home.stat.flows.l">flujos de n8n en producción · ~40 min/día ahorrados</div></div>
+          <div class="cstat"><div class="cstat-n">4</div><div class="cstat-l" data-i18n="home.stat.products.l">productos publicados: web, app en Google Play y 2 assets de Unity</div></div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-line"></div><div class="divider-label" data-i18n="home.divider.xp">Experiencia y formación</div><div class="divider-line"></div></div>
+
+<!-- EXPERIENCIA Y FORMACIÓN -->
+<section id="experiencia">
+  <div class="xp-grid">
+    <div class="reveal">
+      <div class="section-tag" data-i18n="home.xp.tag">Experiencia</div>
+      <h2 class="section-title" data-i18n="home.xp.title">Dónde he trabajado</h2>
+      <ol class="xp-list">
+        <li class="xp-item">
+          <div class="xp-date" data-i18n="home.xp.rem.date">feb. 2025 – may. 2025</div>
+          <h3 class="xp-role" data-i18n="home.xp.rem.role">Desarrollador de realidad virtual (prácticas)</h3>
+          <div class="xp-org">REM Experience · Castellón</div>
+          <ul class="xp-points">
+            <li data-i18n="home.xp.rem.p1">Herramienta de realidad virtual para universitarios en Unity y C#.</li>
+            <li data-i18n="home.xp.rem.p2">Más de 5 paneles de interfaz, multijugador con Netcode for GameObjects y personajes 3D con Animation Rigging.</li>
+            <li data-i18n="home.xp.rem.p3">Empecé sin saber Unity y en menos de 3 meses trabajaba con inyección de dependencias, ScriptableObjects y SOLID.</li>
+          </ul>
+        </li>
+        <li class="xp-item">
+          <div class="xp-date" data-i18n="home.xp.mp.date">feb. 2023 – may. 2023</div>
+          <h3 class="xp-role" data-i18n="home.xp.mp.role">Técnico informático</h3>
+          <div class="xp-org" data-i18n="home.xp.mp.org">Muscleprime SL · tienda online de suplementos</div>
+          <ul class="xp-points">
+            <li data-i18n="home.xp.mp.p1">Mantenimiento de equipos y de la web en WordPress.</li>
+            <li data-i18n="home.xp.mp.p2">Aplicación de inventario en Excel con lector de código de barras, como alternativa gratuita a un programa de pago.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+    <div class="reveal">
+      <div class="section-tag" data-i18n="home.edu.tag">Formación</div>
+      <h2 class="section-title" data-i18n="home.edu.title">Qué he estudiado</h2>
+      <ol class="xp-list">
+        <li class="xp-item">
+          <div class="xp-date" data-i18n="home.edu.n8n.date">nov. 2026</div>
+          <h3 class="xp-role" data-i18n="home.edu.n8n.role">Automatización de empresas con IA (n8n)</h3>
+          <div class="xp-org" data-i18n="home.edu.n8n.org">Cámara de Comercio</div>
+        </li>
+        <li class="xp-item">
+          <div class="xp-date">2025 – 2026</div>
+          <h3 class="xp-role" data-i18n="home.edu.vr.role">Curso de especialización en Videojuegos y Realidad Virtual</h3>
+          <div class="xp-org">IES El Caminàs · Castellón</div>
+        </li>
+        <li class="xp-item">
+          <h3 class="xp-role" data-i18n="home.edu.dam.role">Desarrollo de Aplicaciones Multiplataforma (DAM)</h3>
+          <div class="xp-org" data-i18n="home.edu.dam.org">Ciclo formativo de grado superior</div>
+        </li>
+        <li class="xp-item">
+          <h3 class="xp-role" data-i18n="home.edu.smr.role">Sistemas Microinformáticos y Redes (SMR)</h3>
+          <div class="xp-org" data-i18n="home.edu.smr.org">Ciclo formativo de grado medio</div>
+        </li>
+      </ol>
+      <div class="xp-extra">
+        <div class="xp-extra-row"><span class="xp-extra-k" data-i18n="home.extra.langs.k">Idiomas</span><span data-i18n="home.extra.langs.v">Español y catalán nativos · inglés B1</span></div>
+        <div class="xp-extra-row"><span class="xp-extra-k" data-i18n="home.extra.hiring.k">Contratación</span><span data-i18n="home.extra.hiring.v">Contrato bonificado por Garantía Juvenil</span></div>
       </div>
     </div>
   </div>
