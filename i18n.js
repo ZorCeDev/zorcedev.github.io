@@ -35,7 +35,7 @@
       // — Inicio (index.html) —
       'home.hero.tag': 'Desarrollador junior · Automatización, IA y full stack',
       'home.hero.title': 'Construyo herramientas<br><span class="dim">que resuelven problemas</span><br><span class="hi">y hacen el trabajo solas.</span>',
-      'home.hero.sub': 'Soy César Traver (ZorCeDev), desarrollador junior en Castellón. Trabajo en <strong>automatización con n8n e IA, desarrollo full stack y apps</strong>, y vengo de <em>los videojuegos y la realidad virtual</em>.',
+      'home.hero.sub': 'Soy César Traver (ZorCeDev), desarrollador junior en Castellón. Me dedico a la <strong>automatización con n8n e IA, desarrollo full stack y apps</strong>, y vengo de <em>los videojuegos y la realidad virtual</em>.',
       'home.hero.cta.work': 'Ver proyectos →',
       'home.hero.cta.contact': 'Contacto',
       'home.divider.about': 'Sobre mí',
