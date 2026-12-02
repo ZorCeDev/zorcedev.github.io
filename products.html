@@ -1,117 +1,189 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ZorCeDev — Games &amp; Tools</title>
+<title data-i18n="meta.work.title">Proyectos — César Traver (ZorCeDev)</title>
+<meta name="description" content="Proyectos de César Traver: ColorlessBox, automatizaciones con n8n, agentes de IA, la app Nova Routine, assets de Unity y videojuegos." data-i18n-attr="content:meta.work.desc">
+<link rel="canonical" href="https://zorcedev.github.io/products.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZorCeDev">
+<meta property="og:url" content="https://zorcedev.github.io/products.html">
+<meta property="og:title" content="Proyectos — César Traver (ZorCeDev)">
+<meta property="og:description" content="Proyectos de César Traver: ColorlessBox, automatizaciones con n8n, agentes de IA, la app Nova Routine, assets de Unity y videojuegos.">
+<meta property="og:image" content="https://zorcedev.github.io/res/Cat-Logo-export.png">
+<meta property="og:image:alt" content="Logo de ZorCeDev: un gato en pixel art">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="res/Cat-Logo-export.png">
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,600;0,700;1,400&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav>
+<nav aria-label="Navegación principal" data-i18n-attr="aria-label:nav.label">
   <a class="logo" href="index.html"><img src="res/Cat-Logo-export.png" alt="" class="logo-icon"><span>ZorCe<em>Dev</em></span></a>
-  <ul class="nav-links">
-    <li><a href="index.html">About</a></li>
-    <li><a href="products.html" class="active">Work</a></li>
-    <li><a href="links.html">Links</a></li>
-  </ul>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav.about">Sobre mí</a></li>
+      <li><a href="products.html" class="active" aria-current="page" data-i18n="nav.work">Proyectos</a></li>
+      <li><a href="links.html" data-i18n="nav.contact">Contacto</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label">
+      <button type="button" data-lang-switch="es" aria-pressed="true" lang="es">ES</button>
+      <button type="button" data-lang-switch="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
 </nav>
 
-<section style="padding: 9rem 4rem 3rem;">
-  <div style="max-width:1100px;margin:0 auto;" class="reveal">
-    <div class="section-tag">What I've built</div>
-    <h1 class="section-title">Games &amp; Tools</h1>
-    <p class="page-sub">Shipped projects — games, assets, and utilities.</p>
+<section class="page-section">
+  <div class="page-head reveal">
+    <div class="section-tag" data-i18n="work.tag">Lo que he construido</div>
+    <h1 class="section-title" data-i18n="work.title">Proyectos</h1>
+    <p class="page-sub" data-i18n="work.sub">Automatización, IA, web, apps y videojuegos: lo que está en producción, lo publicado y lo que estoy desarrollando ahora.</p>
   </div>
 
-  <div class="work-grid reveal" style="max-width:1100px;margin:2rem auto 0;">
+  <div class="work-filters reveal">
+    <div class="filters" role="group" aria-label="Filtrar proyectos por categoría" data-i18n-attr="aria-label:work.filter.label">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-i18n="work.filter.all">Todos</button>
+      <button type="button" class="filter-btn" data-filter="automation" aria-pressed="false" data-i18n="work.filter.automation">Automatización e IA</button>
+      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false" data-i18n="work.filter.web">Web</button>
+      <button type="button" class="filter-btn" data-filter="apps" aria-pressed="false" data-i18n="work.filter.apps">Apps</button>
+      <button type="button" class="filter-btn" data-filter="games" aria-pressed="false" data-i18n="work.filter.games">Videojuegos y VR</button>
+    </div>
+    <p class="filter-count" id="work-count" aria-live="polite"></p>
+  </div>
 
-    <!-- ColorlessBox -->
-    <div class="work-card featured">
-      <div class="work-type">Web App <span class="type-pill">Full-Stack</span><span class="type-pill">13 Languages</span></div>
-      <h3 class="work-name">ColorlessBox</h3>
-      <p class="work-desc">A deck builder, sharing, and analysis platform for the Pokémon Trading Card Game. Build and share decks, browse the full card database with real-time search, track tournaments with PDF exports, and follow other players — with social features like likes, comments, and favorites. Built solo end-to-end and shipped to production with real users.</p>
+  <div class="work-grid reveal" id="work-grid">
+
+    <!-- 1. ColorlessBox -->
+    <article class="work-card featured" data-category="web">
+      <div class="work-type"><span data-i18n="work.type.web">Aplicación web</span><span class="type-pill">Full stack</span><span class="type-pill" data-i18n="work.pill.featured">Destacado</span></div>
+      <h2 class="work-name">ColorlessBox</h2>
+      <p class="work-desc" data-i18n="work.cb.desc">Web gratuita para crear y compartir mazos de Pokémon TCG. Tiene más de 23.000 cartas, está traducida a 13 idiomas y recibe mazos publicados por usuarios y visitas de varios países.</p>
+      <ul class="work-points">
+        <li data-i18n="work.cb.p1">Alojada en mi VPS (OVH, Debian, Docker, Caddy) desde 11/2026, tras migrarla desde Vercel, Render y Supabase.</li>
+        <li data-i18n="work.cb.p2">Resolví un desbordamiento de consumo en Supabase optimizando consultas y comprimiendo datos.</li>
+        <li data-i18n="work.cb.p3">Pruebas automatizadas e integración continua con GitHub Actions.</li>
+      </ul>
       <div class="work-tags">
-        <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">ASP.NET Core</span><span class="tag">PostgreSQL</span><span class="tag">TailwindCSS</span>
+        <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">ASP.NET Core</span><span class="tag">PostgreSQL</span><span class="tag">TailwindCSS</span><span class="tag">GitHub Actions</span><span class="tag">Docker</span><span class="tag">Caddy</span>
       </div>
       <div class="work-footer">
-        <div class="work-status">Live · Free · 2026</div>
-        <a href="https://colorlessbox.net" target="_blank" class="work-link">Visit ColorlessBox →</a>
+        <div class="work-status" data-i18n="work.cb.status">En producción desde 07/2026 · Gratis</div>
+        <div class="work-links"><a href="https://colorlessbox.net" target="_blank" rel="noopener" class="work-link" data-i18n="work.cb.link">Visitar ColorlessBox →</a></div>
       </div>
-    </div>
+    </article>
 
-    <!-- Pactum X -->
-    <div class="work-card featured">
-      <div class="work-type">Game <span class="type-pill">2D · Action</span><span class="type-pill">Pixel Art</span></div>
-      <h3 class="work-name">Pactum X</h3>
-      <p class="work-desc">My first Unity game — a 2D action prototype built during my game dev course at IES Caminas. Made as a team project, it was my first real experience taking a game from zero to a playable, downloadable build. A pixel-art fantasy action game for Windows and Linux.</p>
+    <!-- 2. Automatizaciones diarias con n8n -->
+    <article class="work-card" data-category="automation">
+      <div class="work-type"><span data-i18n="work.type.automation">Automatización</span><span class="type-pill" data-i18n="work.pill.selfhosted">Autoalojado</span></div>
+      <h2 class="work-name" data-i18n="work.n8n.name">Automatizaciones diarias con n8n</h2>
+      <p class="work-desc" data-i18n="work.n8n.desc">Dos flujos que se ejecutan solos cada mañana. A las 5:00, uno consulta una API, actualiza la base de datos si hay datos nuevos y envía un informe por correo. A las 8:00, otro envía por correo los usuarios nuevos del día anterior a partir de una consulta SQL. Ahorran unos 40 minutos al día.</p>
       <div class="work-tags">
-        <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">2D</span><span class="tag">Pixel Art</span><span class="tag">Fantasy</span><span class="tag">Windows · Linux</span>
+        <span class="tag">n8n</span><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag" data-i18n="work.tag.restapi">API REST</span><span class="tag">VPS</span>
       </div>
       <div class="work-footer">
-        <div class="work-status">Prototype · 2026</div>
-        <a href="https://chinwenwencha.itch.io/pactum-x" target="_blank" class="work-link">Play on itch.io →</a>
+        <div class="work-status" data-i18n="work.n8n.status">Nov. 2026 · En producción</div>
       </div>
-    </div>
+    </article>
 
-    <!-- Telemetry System -->
-    <div class="work-card">
-      <div class="work-type">Unity Asset <span class="type-pill">Runtime · Analytics</span></div>
-      <h3 class="work-name">Telemetry System</h3>
-      <p class="work-desc">A lightweight, modular telemetry asset for Unity. Track player events and session data with a clean API that drops into any project architecture.</p>
+    <!-- 3. Extracción de datos de facturas con agentes de IA -->
+    <article class="work-card" data-category="automation">
+      <div class="work-type"><span data-i18n="work.type.ai">IA</span><span class="type-pill" data-i18n="work.pill.agents">Agentes de IA</span></div>
+      <h2 class="work-name" data-i18n="work.inv.name">Extracción de datos de facturas con agentes de IA</h2>
+      <p class="work-desc" data-i18n="work.inv.desc">Un agente recibe una factura (un PDF por webhook, o un PDF o una imagen por un bot de Telegram) y extrae sus datos. Si llega una imagen, un segundo agente saca antes el texto.</p>
+      <div class="work-tags">
+        <span class="tag">n8n</span><span class="tag">Gemini</span><span class="tag">Telegram</span><span class="tag">Webhooks</span>
+      </div>
+      <div class="work-footer">
+        <div class="work-status" data-i18n="work.inv.status">Nov. 2026 · En desarrollo</div>
+      </div>
+    </article>
+
+    <!-- 4. Nova Routine -->
+    <article class="work-card" data-category="apps">
+      <div class="work-type"><span data-i18n="work.type.android">App Android</span><span class="type-pill">Google Play</span></div>
+      <h2 class="work-name">Nova Routine</h2>
+      <p class="work-desc" data-i18n="work.nova.desc">App de agenda y rutinas integrada con Google Drive, Google Calendar e inicio de sesión con Google. Pasó la revisión de Google Play a la primera. Tiene versión gratuita y versión premium de pago.</p>
+      <div class="work-tags">
+        <span class="tag">Kotlin</span><span class="tag">Android</span><span class="tag">Google Drive</span><span class="tag">Google Calendar</span><span class="tag">Google Sign-In</span>
+      </div>
+      <div class="work-footer">
+        <div class="work-status" data-i18n="work.nova.status">Publicada · Gratis y premium · 2026</div>
+        <div class="work-links"><a href="https://play.google.com/store/apps/details?id=com.nova.routine" target="_blank" rel="noopener" class="work-link" data-i18n="work.nova.link">Ver en Google Play →</a></div>
+      </div>
+    </article>
+
+    <!-- 5. Telemetry System -->
+    <article class="work-card" data-category="games">
+      <div class="work-type"><span data-i18n="work.type.asset">Asset de Unity</span><span class="type-pill">Unity Asset Store</span></div>
+      <h2 class="work-name">Telemetry System</h2>
+      <p class="work-desc" data-i18n="work.tel.desc">Sistema modular para registrar eventos del jugador y datos de sesión y enviarlos a tu base de datos.</p>
       <div class="work-tags">
         <span class="tag">C#</span><span class="tag">Unity</span><span class="tag">Extenject</span>
       </div>
       <div class="work-footer">
-        <div class="work-status">14,71€ · Asset Store</div>
-        <a href="https://assetstore.unity.com/packages/tools/utilities/telemetry-system-zorcedev-371662" target="_blank" class="work-link">View asset →</a>
+        <div class="work-status" data-i18n="work.status.published">Publicado · 2026</div>
+        <div class="work-links"><a href="https://assetstore.unity.com/packages/tools/utilities/telemetry-system-zorcedev-371662" target="_blank" rel="noopener" class="work-link" data-i18n="work.link.asset">Ver en la Asset Store →</a></div>
       </div>
-    </div>
+    </article>
 
-    <!-- Nova Routine -->
-    <div class="work-card">
-      <div class="work-type">Android App <span class="type-pill">Play Store · App</span></div>
-      <h3 class="work-name">Nova Routine</h3>
-      <p class="work-desc">Nova Routine is a productivity app designed to help users manage their daily tasks and routines effectively.</p>
+    <!-- 6. Achievement System -->
+    <article class="work-card" data-category="games">
+      <div class="work-type"><span data-i18n="work.type.asset">Asset de Unity</span><span class="type-pill">Unity Asset Store</span></div>
+      <h2 class="work-name">Achievement System</h2>
+      <p class="work-desc" data-i18n="work.ach.desc">Sistema para añadir logros a un juego hecho en Unity.</p>
       <div class="work-tags">
-        <span class="tag">Kotlin</span><span class="tag">Android Studio</span><span class="tag">Play Store</span>
+        <span class="tag">C#</span><span class="tag">Unity</span>
       </div>
       <div class="work-footer">
-        <div class="work-status">Free · Play Store · Premium</div>
-        <a href="https://play.google.com/store/apps/details?id=com.nova.routine" target="_blank" class="work-link">View App →</a>
+        <div class="work-status" data-i18n="work.status.published">Publicado · 2026</div>
+        <div class="work-links">
+          <a href="docs/AchievementSystem_Documentation.pdf" target="_blank" rel="noopener" class="work-link" data-i18n="work.ach.docs">Documentación (PDF)</a>
+          <a href="https://assetstore.unity.com/packages/tools/game-toolkits/achievement-system-zorcedev-396154" target="_blank" rel="noopener" class="work-link" data-i18n="work.link.asset">Ver en la Asset Store →</a>
+        </div>
       </div>
-    </div>
+    </article>
 
-    <!-- Coconuts -->
-    <div class="work-card">
-      <div class="work-type">Game<span class="type-pill">3D · Platformer</span></div>
-      <h3 class="work-name">Coconuts</h3>
-      <p class="work-desc">CocoNuts is a multiplayer video game developed as a project for the Specialization Course in Video Game Development at IES Caminas (Castellón de la Plana), built in Unity 6</p>
+    <!-- 7. Coconuts -->
+    <article class="work-card" data-category="games">
+      <div class="work-type"><span data-i18n="work.type.game">Videojuego</span><span class="type-pill" data-i18n="work.coco.pill">3D · Plataformas · Multijugador</span></div>
+      <h2 class="work-name">Coconuts</h2>
+      <p class="work-desc" data-i18n="work.coco.desc">Juego de plataformas 3D multijugador hecho en Unity 6 como proyecto del curso de especialización en Videojuegos y Realidad Virtual. Disponible para Windows y Linux.</p>
       <div class="work-tags">
-        <span class="tag">C#</span><span class="tag">Unity</span><span class="tag">3D</span><span class="tag">Windows · Linux</span>
+        <span class="tag">C#</span><span class="tag">Unity 6</span><span class="tag" data-i18n="work.tag.multiplayer">Multijugador</span><span class="tag">Windows · Linux</span>
       </div>
       <div class="work-footer">
-        <div class="work-status">Prototype · Free · 2026</div>
-        <a href="https://zorcedev.itch.io/coconuts" target="_blank" class="work-link">Play on itch.io →</a>
+        <div class="work-status" data-i18n="work.coco.status">Publicado en itch.io · 2026</div>
+        <div class="work-links"><a href="https://zorcedev.itch.io/coconuts" target="_blank" rel="noopener" class="work-link" data-i18n="work.link.itch">Jugar en itch.io →</a></div>
       </div>
-    </div>
+    </article>
 
-    <!-- More coming -->
-    <div class="more-card">
-      <div style="font-size:2rem;">🎮</div>
-      <div class="more-card-label">More games &amp; tools coming soon</div>
-    </div>
+    <!-- 8. Pactum X -->
+    <article class="work-card" data-category="games">
+      <div class="work-type"><span data-i18n="work.type.game">Videojuego</span><span class="type-pill" data-i18n="work.pactum.pill">2D · Acción · Pixel art</span></div>
+      <h2 class="work-name">Pactum X</h2>
+      <p class="work-desc" data-i18n="work.pactum.desc">Prototipo de acción 2D en pixel art, hecho en equipo durante el curso de especialización. Disponible para Windows y Linux. Está publicado en la cuenta de itch.io del equipo.</p>
+      <div class="work-tags">
+        <span class="tag">C#</span><span class="tag">Unity</span><span class="tag">2D</span><span class="tag">Windows · Linux</span>
+      </div>
+      <div class="work-footer">
+        <div class="work-status" data-i18n="work.pactum.status">Prototipo · En equipo · 2026</div>
+        <div class="work-links"><a href="https://chinwenwencha.itch.io/pactum-x" target="_blank" rel="noopener" class="work-link" data-i18n="work.link.itch">Jugar en itch.io →</a></div>
+      </div>
+    </article>
 
   </div>
 </section>
 
 <footer>
   <div class="footer-brand"><span>ZorCe</span>Dev</div>
-  <div class="footer-note">© 2026 · Game Developer · All rights reserved</div>
+  <div class="footer-note" data-i18n="footer.note">© 2026 · César Traver · Desarrollador junior</div>
 </footer>
 
+<script src="i18n.js" defer></script>
 <script src="main.js" defer></script>
 </body>
 </html>
