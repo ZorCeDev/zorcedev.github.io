@@ -1,22 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ZorCeDev — Games &amp; Tools</title>
+<title data-i18n="meta.work.title">Proyectos — César Traver (ZorCeDev)</title>
+<meta name="description" content="Proyectos de César Traver: ColorlessBox, automatizaciones con n8n, agentes de IA, la app Nova Routine, assets de Unity y videojuegos." data-i18n-attr="content:meta.work.desc">
+<link rel="canonical" href="https://zorcedev.github.io/products.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZorCeDev">
+<meta property="og:url" content="https://zorcedev.github.io/products.html">
+<meta property="og:title" content="Proyectos — César Traver (ZorCeDev)">
+<meta property="og:description" content="Proyectos de César Traver: ColorlessBox, automatizaciones con n8n, agentes de IA, la app Nova Routine, assets de Unity y videojuegos.">
+<meta property="og:image" content="https://zorcedev.github.io/res/Cat-Logo-export.png">
+<meta property="og:image:alt" content="Logo de ZorCeDev: un gato en pixel art">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="res/Cat-Logo-export.png">
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,600;0,700;1,400&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav>
+<nav aria-label="Navegación principal" data-i18n-attr="aria-label:nav.label">
   <a class="logo" href="index.html"><img src="res/Cat-Logo-export.png" alt="" class="logo-icon"><span>ZorCe<em>Dev</em></span></a>
-  <ul class="nav-links">
-    <li><a href="index.html">About</a></li>
-    <li><a href="products.html" class="active">Work</a></li>
-    <li><a href="links.html">Links</a></li>
-  </ul>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav.about">Sobre mí</a></li>
+      <li><a href="products.html" class="active" aria-current="page" data-i18n="nav.work">Proyectos</a></li>
+      <li><a href="links.html" data-i18n="nav.contact">Contacto</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label">
+      <button type="button" data-lang-switch="es" aria-pressed="true" lang="es">ES</button>
+      <button type="button" data-lang-switch="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
 </nav>
 
 <section style="padding: 9rem 4rem 3rem;">
@@ -109,9 +127,10 @@
 
 <footer>
   <div class="footer-brand"><span>ZorCe</span>Dev</div>
-  <div class="footer-note">© 2026 · Game Developer · All rights reserved</div>
+  <div class="footer-note" data-i18n="footer.note">© 2026 · César Traver · Desarrollador junior</div>
 </footer>
 
+<script src="i18n.js" defer></script>
 <script src="main.js" defer></script>
 </body>
 </html>
