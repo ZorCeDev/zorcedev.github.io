@@ -132,7 +132,35 @@
       'work.coco.status': 'Publicado en itch.io · 2026',
       'work.pactum.pill': '2D · Acción · Pixel art',
       'work.pactum.desc': 'Prototipo de acción 2D en pixel art, hecho en equipo durante el curso de especialización. Disponible para Windows y Linux. Está publicado en la cuenta de itch.io del equipo.',
-      'work.pactum.status': 'Prototipo · En equipo · 2026'
+      'work.pactum.status': 'Prototipo · En equipo · 2026',
+
+      // — Contacto (links.html) —
+      'links.tagline': 'Desarrollador junior · Automatización, IA y full stack',
+      'links.location': 'Castellón de la Plana, España',
+      'links.cv': 'Descargar CV (PDF)',
+      'links.divider': 'Escríbeme',
+      'links.contact.tag': 'Contacto',
+      'links.contact.title': 'Hablemos.',
+      'links.contact.text': 'Si buscas un desarrollador junior para <strong>automatización, IA o desarrollo web</strong>, o quieres comentar algún proyecto, escríbeme por el formulario o directamente por correo.',
+      'links.email.label': 'Correo',
+      'form.name': 'Nombre',
+      'form.name.ph': 'Tu nombre',
+      'form.email': 'Correo',
+      'form.email.ph': 'tu@correo.com',
+      'form.message': 'Mensaje',
+      'form.message.ph': 'Cuéntame en qué puedo ayudarte',
+      'form.submit': 'Enviar mensaje →',
+      'form.sending': 'Enviando…',
+      'form.sent': 'Enviado ✓',
+      'form.retry': 'Reintentar →',
+      'form.status.sent': 'Gracias, he recibido tu mensaje.',
+      'form.status.error': 'No se ha podido enviar el mensaje. Escríbeme directamente a {email}.',
+      'form.err.name.required': 'Escribe tu nombre.',
+      'form.err.name.short': 'El nombre debe tener al menos 2 caracteres.',
+      'form.err.email.required': 'Escribe tu correo.',
+      'form.err.email.invalid': 'Ese correo no parece válido.',
+      'form.err.message.required': 'Escribe un mensaje.',
+      'form.err.message.short': 'El mensaje debe tener al menos 10 caracteres.'
     },
     en: {
       // — Common —
@@ -250,7 +278,35 @@
       'work.coco.status': 'Published on itch.io · 2026',
       'work.pactum.pill': '2D · Action · Pixel art',
       'work.pactum.desc': 'A 2D pixel-art action prototype, made as a team during the specialisation course. Available for Windows and Linux. It’s published on the team’s itch.io account.',
-      'work.pactum.status': 'Prototype · Team project · 2026'
+      'work.pactum.status': 'Prototype · Team project · 2026',
+
+      // — Contact (links.html) —
+      'links.tagline': 'Junior Developer · Automation, AI & Full Stack',
+      'links.location': 'Castellón de la Plana, Spain',
+      'links.cv': 'Download CV (PDF)',
+      'links.divider': 'Get in touch',
+      'links.contact.tag': 'Contact',
+      'links.contact.title': 'Let’s talk.',
+      'links.contact.text': 'If you’re looking for a junior developer for <strong>automation, AI or web development</strong>, or want to talk about a project, write to me using the form or directly by email.',
+      'links.email.label': 'Email',
+      'form.name': 'Name',
+      'form.name.ph': 'Your name',
+      'form.email': 'Email',
+      'form.email.ph': 'you@email.com',
+      'form.message': 'Message',
+      'form.message.ph': 'Tell me how I can help',
+      'form.submit': 'Send message →',
+      'form.sending': 'Sending…',
+      'form.sent': 'Sent ✓',
+      'form.retry': 'Try again →',
+      'form.status.sent': 'Thanks, I’ve received your message.',
+      'form.status.error': 'Your message couldn’t be sent. Please email me directly at {email}.',
+      'form.err.name.required': 'Please enter your name.',
+      'form.err.name.short': 'Your name must be at least 2 characters long.',
+      'form.err.email.required': 'Please enter your email.',
+      'form.err.email.invalid': 'That email doesn’t look valid.',
+      'form.err.message.required': 'Please write a message.',
+      'form.err.message.short': 'Your message must be at least 10 characters long.'
     }
   };
 

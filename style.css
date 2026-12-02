@@ -157,6 +157,7 @@ section { padding: 6rem 4rem; }
 
 /* ABOUT */
 .about-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 6rem; align-items: center; }
+.about-grid > *, .xp-grid > * { min-width: 0; }
 .about-text { color: var(--muted); line-height: 1.8; font-size: 1.02rem; margin-bottom: 1.25rem; }
 .about-text strong { color: var(--text); font-weight: 500; }
 .about-text em { color: var(--accent-hover); font-style: italic; font-weight: 400; }
@@ -282,6 +283,21 @@ section { padding: 6rem 4rem; }
 .field input:focus, .field textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-tint); }
 .field input::placeholder, .field textarea::placeholder { color: var(--faint); }
 .field textarea { min-height: 130px; }
+.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: #e5534b; }
+.field-error { font-family: var(--mono); font-size: 0.7rem; color: #ff7b72; }
+.hp-field { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.form-submit { justify-content: center; width: 100%; }
+.form-submit:disabled { cursor: default; opacity: 0.85; transform: none; box-shadow: none; }
+.form-submit.is-sent, .form-submit.is-sent:hover { background: #5a9a5a; border-color: #5a9a5a; }
+.form-status { font-size: 0.9rem; line-height: 1.6; color: var(--muted); min-height: 1.5em; }
+.form-status.is-ok { color: var(--accent-hover); }
+.form-status.is-error { color: #ff7b72; }
+.form-status a { color: var(--text); }
+.contact-section { padding: 3rem 4rem 2rem; }
+.contact-section .form { margin-top: 2rem; position: relative; }
+a.email-block { text-decoration: none; color: inherit; }
+.links-location { color: var(--faint); font-family: var(--mono); font-size: 0.7rem; margin-top: 0.35rem; letter-spacing: 0.08em; }
+h1.links-name { font-weight: 500; }
 
 /* LINKS PAGE */
 .links-hero { text-align: center; padding: 9rem 2rem 3rem; position: relative; overflow: hidden; background-image: var(--grid-bg); background-position: center; }
@@ -333,6 +349,7 @@ footer { border-top: 1px solid var(--border); padding: 2rem 4rem; display: flex;
   .contact-inner { grid-template-columns: 1fr; gap: 3rem; }
   footer { flex-direction: column; gap: 0.5rem; text-align: center; padding: 2rem 1.5rem; }
   .links-contact { padding: 0 0 4rem; }
+  .contact-section { padding: 3rem 1.5rem 2rem; }
 }
 
 @media (max-width: 480px) {
@@ -342,4 +359,6 @@ footer { border-top: 1px solid var(--border); padding: 2rem 4rem; display: flex;
   .nav-links { gap: 0.85rem; }
   .nav-links a { font-size: 0.62rem; letter-spacing: 0.06em; }
   .lang-switch button { padding: 0.25rem 0.45rem; }
+  .about-card { padding: 1.5rem; }
+  .cstat { padding: 1rem 0.75rem; }
 }

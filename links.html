@@ -40,49 +40,84 @@
 <!-- PROFILE -->
 <section class="links-hero">
   <div class="links-avatar"><img src="res/Cat-Logo-export.png" alt="ZorCeDev"></div>
-  <div class="links-name">ZorCeDev</div>
-  <div class="links-tagline">Game Developer · Making games &amp; the tools to build them</div>
+  <h1 class="links-name">César Traver · ZorCeDev</h1>
+  <div class="links-tagline" data-i18n="links.tagline">Desarrollador junior · Automatización, IA y full stack</div>
+  <div class="links-location" data-i18n="links.location">Castellón de la Plana, España</div>
 </section>
 
 <!-- LINK CARDS -->
 <div class="links-list">
-  <a href="https://zorcedev.itch.io/" target="_blank" class="link-card reveal">
-    <span class="link-icon">🎮</span>
-    <span class="link-label">itch.io</span>
+  <a href="mailto:cesartraver@gmail.com" class="link-card reveal">
+    <span class="link-icon">✉</span>
+    <span class="link-label">cesartraver@gmail.com</span>
     <span class="link-arrow">→</span>
   </a>
-  <a href="https://assetstore.unity.com/publishers/142258" target="_blank" class="link-card reveal">
-    <span class="link-icon">▸</span>
-    <span class="link-label">Unity Asset Store</span>
+  <!-- TODO_URL_LINKEDIN: URL del perfil de LinkedIn -->
+  <a href="TODO_URL_LINKEDIN" target="_blank" rel="noopener" class="link-card reveal">
+    <span class="link-icon">in</span>
+    <span class="link-label">LinkedIn</span>
     <span class="link-arrow">→</span>
   </a>
-  <a href="https://github.com/CesarTraver" target="_blank" class="link-card reveal">
+  <a href="https://github.com/CesarTraver" target="_blank" rel="noopener" class="link-card reveal">
     <span class="link-icon">⌥</span>
     <span class="link-label">GitHub</span>
     <span class="link-arrow">→</span>
   </a>
+  <a href="https://zorcedev.itch.io/" target="_blank" rel="noopener" class="link-card reveal">
+    <span class="link-icon">🎮</span>
+    <span class="link-label">itch.io</span>
+    <span class="link-arrow">→</span>
+  </a>
+  <a href="https://assetstore.unity.com/publishers/142258" target="_blank" rel="noopener" class="link-card reveal">
+    <span class="link-icon">▸</span>
+    <span class="link-label">Unity Asset Store</span>
+    <span class="link-arrow">→</span>
+  </a>
+  <a href="docs/CV_Cesar_Traver.pdf" download class="link-card link-card-cv reveal">
+    <span class="link-icon">↓</span>
+    <span class="link-label" data-i18n="links.cv">Descargar CV (PDF)</span>
+    <span class="link-arrow">→</span>
+  </a>
 </div>
 
-<div class="divider"><div class="divider-line"></div><div class="divider-label">Say hello</div><div class="divider-line"></div></div>
+<div class="divider"><div class="divider-line"></div><div class="divider-label" data-i18n="links.divider">Escríbeme</div><div class="divider-line"></div></div>
 
 <!-- CONTACT -->
-<section style="padding: 3rem 4rem 2rem;">
+<section class="contact-section">
   <div class="links-contact reveal">
-    <div class="section-tag">Contact</div>
-    <h2 class="section-title">Let's talk.</h2>
-    <p class="contact-text">Whether you have a question about an asset, want to give feedback, or just want to connect — <strong>I'm happy to hear from you.</strong></p>
-    <div class="email-block">
+    <div class="section-tag" data-i18n="links.contact.tag">Contacto</div>
+    <h2 class="section-title" data-i18n="links.contact.title">Hablemos.</h2>
+    <p class="contact-text" data-i18n-html="links.contact.text">Si buscas un desarrollador junior para <strong>automatización, IA o desarrollo web</strong>, o quieres comentar algún proyecto, escríbeme por el formulario o directamente por correo.</p>
+    <a class="email-block" href="mailto:cesartraver@gmail.com">
       <div class="email-icon">✉</div>
       <div>
-        <div class="email-label">Email</div>
-        <div class="email-value">zorcedev@gmail.com</div>
+        <div class="email-label" data-i18n="links.email.label">Correo</div>
+        <div class="email-value">cesartraver@gmail.com</div>
       </div>
-    </div>
-    <form class="form" style="margin-top:2rem;">
-      <div class="field"><label>Name</label><input type="text" placeholder="Your name" required></div>
-      <div class="field"><label>Email</label><input type="email" placeholder="your@email.com" required></div>
-      <div class="field"><label>Message</label><textarea placeholder="What's on your mind?" required></textarea></div>
-      <button type="submit" class="btn btn-fill" style="justify-content:center;width:100%;">Send Message →</button>
+    </a>
+    <form class="form" id="contact-form" novalidate>
+      <div class="field">
+        <label for="cf-name" data-i18n="form.name">Nombre</label>
+        <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="cf-name-error" placeholder="Tu nombre" data-i18n-attr="placeholder:form.name.ph">
+        <p class="field-error" id="cf-name-error" hidden></p>
+      </div>
+      <div class="field">
+        <label for="cf-email" data-i18n="form.email">Correo</label>
+        <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="cf-email-error" placeholder="tu@correo.com" data-i18n-attr="placeholder:form.email.ph">
+        <p class="field-error" id="cf-email-error" hidden></p>
+      </div>
+      <div class="field">
+        <label for="cf-message" data-i18n="form.message">Mensaje</label>
+        <textarea id="cf-message" name="message" maxlength="5000" required aria-describedby="cf-message-error" placeholder="Cuéntame en qué puedo ayudarte" data-i18n-attr="placeholder:form.message.ph"></textarea>
+        <p class="field-error" id="cf-message-error" hidden></p>
+      </div>
+      <!-- Honeypot anti-spam: invisible para personas; si llega relleno no se envía nada -->
+      <div class="hp-field" aria-hidden="true">
+        <label for="cf-website">Website</label>
+        <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <button type="submit" class="btn btn-fill form-submit">Enviar mensaje →</button>
+      <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
