@@ -237,6 +237,23 @@ section { padding: 6rem 4rem; }
 .work-link:hover { gap: 0.7rem; color: var(--accent-hover); }
 
 .work-card.featured { grid-column: 1 / -1; }
+.work-card[hidden] { display: none; }
+.work-points { padding-left: 1.1rem; color: var(--muted); font-size: 0.92rem; line-height: 1.65; }
+.work-points li + li { margin-top: 0.3rem; }
+.work-points li::marker { color: var(--accent); }
+.work-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; justify-content: flex-end; }
+.work-footer { gap: 1rem; flex-wrap: wrap; }
+
+/* PÁGINAS INTERIORES Y FILTROS */
+.page-section { padding: 9rem 4rem 3rem; }
+.page-head, .work-filters { max-width: 1100px; margin: 0 auto; }
+.page-section .work-grid { max-width: 1100px; margin: 1.5rem auto 0; }
+.work-filters { margin-top: 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.filter-btn { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 0.45rem 0.9rem; cursor: pointer; transition: color 0.2s, border-color 0.2s, background 0.2s; }
+.filter-btn:hover { color: var(--text); border-color: var(--accent); }
+.filter-btn[aria-pressed="true"] { background: var(--accent-tint); color: var(--accent); border-color: var(--accent); }
+.filter-count { font-family: var(--mono); font-size: 0.65rem; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
 
 .more-card {
   background: transparent; border: 1px dashed var(--border);
@@ -304,6 +321,9 @@ footer { border-top: 1px solid var(--border); padding: 2rem 4rem; display: flex;
   .nav-right { gap: 1.25rem; }
   section { padding: 4rem 1.5rem; }
   .hero { padding: 7rem 1.5rem 4rem; }
+  .page-section { padding: 7rem 1.5rem 3rem; }
+  .work-card { padding: 1.5rem; }
+  .work-links { justify-content: flex-start; }
   .divider { padding: 0 1.5rem; }
   .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
   .xp-grid { grid-template-columns: 1fr; gap: 3rem; }
